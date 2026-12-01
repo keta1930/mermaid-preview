@@ -1,0 +1,7 @@
+**/*
+!dist/**
+!src/preview.css
+!examples/sample.md
+!package.json
+!README.md
+!LICENSE

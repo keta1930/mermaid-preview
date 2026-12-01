@@ -1,0 +1,21 @@
+[data-mermaid-preview] {
+  margin-block: 1em;
+  overflow-x: auto;
+}
+[data-mermaid-preview] > pre[hidden] {
+  display: none;
+}
+[data-mermaid-preview] svg {
+  max-width: 100%;
+  height: auto;
+}
+.mermaid-preview-error {
+  color: var(--vscode-errorForeground);
+  white-space: pre-wrap;
+}
+.mermaid-preview-scratch {
+  position: absolute;
+  width: 100%;
+  visibility: hidden;
+  pointer-events: none;
+}

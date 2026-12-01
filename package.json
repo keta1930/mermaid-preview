@@ -1,0 +1,75 @@
+{
+  "name": "mermaid-preview",
+  "displayName": "Mermaid Preview",
+  "description": "在 VS Code 的 Markdown 预览中显示 Mermaid 图。",
+  "version": "0.1.0",
+  "publisher": "keta1930",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "categories": [
+    "Visualization"
+  ],
+  "keywords": [
+    "markdown",
+    "mermaid",
+    "preview"
+  ],
+  "main": "./dist/extension.cjs",
+  "extensionKind": [
+    "workspace"
+  ],
+  "capabilities": {
+    "virtualWorkspaces": true,
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "mermaidPreview.openExample",
+        "title": "Mermaid Preview: 打开示例"
+      }
+    ],
+    "markdown.markdownItPlugins": true,
+    "markdown.previewScripts": [
+      "./dist/preview.js"
+    ],
+    "markdown.previewStyles": [
+      "./src/preview.css"
+    ]
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "test": "tsx --test test/*.test.ts",
+    "test:ui": "node scripts/ui-smoke.cjs",
+    "vscode:prepublish": "npm run check && npm run build",
+    "package": "vsce package --no-dependencies"
+  },
+  "dependencies": {
+    "mermaid": "^11.17.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "22.20.4",
+    "@types/vscode": "1.96.0",
+    "@vscode/test-electron": "2.5.2",
+    "@vscode/vsce": "3.9.2",
+    "esbuild": "0.25.12",
+    "markdown-it": "^14.1.0",
+    "tsx": "^4.20.0",
+    "typescript": "5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/keta1930/mermaid-preview.git"
+  },
+  "homepage": "https://github.com/keta1930/mermaid-preview#readme",
+  "bugs": {
+    "url": "https://github.com/keta1930/mermaid-preview/issues"
+  }
+}
