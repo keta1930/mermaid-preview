@@ -3,7 +3,7 @@ const { downloadAndUnzipVSCode, resolveCliPathFromVSCodeExecutablePath } = requi
 const { execFileSync } = require('node:child_process');
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const { version } = require('../package.json');
+const { name, version } = require('../package.json');
 
 async function main() {
   const date = new Date().toISOString().slice(0, 10).replaceAll('-', '');
@@ -20,7 +20,7 @@ async function main() {
     'workbench.startupEditor': 'none', 'extensions.autoUpdate': false,
     'telemetry.telemetryLevel': 'off', 'update.mode': 'none', 'editor.minimap.enabled': false,
   }));
-  const vsix = path.resolve(`mermaid-preview-${version}.vsix`);
+  const vsix = path.resolve(`${name}-${version}.vsix`);
   const install = [...args, '--install-extension', vsix];
   if (process.env.VSCODE_CLI_JS_PATH) {
     execFileSync(executablePath, [process.env.VSCODE_CLI_JS_PATH, ...install], {

@@ -1,4 +1,4 @@
-# Mermaid Preview
+# Mermaid Preview (Keta)
 
 在 VS Code 的 Markdown 预览中查看 Mermaid 流程图、时序图等图表。
 
@@ -23,7 +23,7 @@ npm run check
 npm test
 npm run package
 npm run test:ui
-code --install-extension mermaid-preview-0.1.0.vsix
+code --install-extension keta-mermaid-preview-0.1.0.vsix
 ```
 
 界面测试会在独立配置中安装 VSIX 并启动 VS Code 1.96.4。可用 `VSCODE_EXECUTABLE_PATH` 指定已有的测试版 VS Code 可执行文件。

@@ -1,6 +1,6 @@
 {
-  "name": "mermaid-preview",
-  "displayName": "Mermaid Preview",
+  "name": "keta-mermaid-preview",
+  "displayName": "Mermaid Preview (Keta)",
   "description": "在 VS Code 的 Markdown 预览中显示 Mermaid 图。",
   "version": "0.1.0",
   "publisher": "keta1930",
